@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Automation Framework">
+<listeners>
+		<listener class-name="com.src.listners.ListnersClass"></listener>
+</listeners>
+<test name="Automation">
+<classes>
+<class name="com.test.testcases.HomePageTest" />
+</classes>
+</test>
+</suite>
