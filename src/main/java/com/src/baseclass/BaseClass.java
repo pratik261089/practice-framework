@@ -35,7 +35,9 @@ public class BaseClass {
 	
 	public static void initialzation() {
 		
-	String browserName = prop.getProperty("browser");
+		String browserName=System.getProperty("browser")!=null ? System.getProperty("browser"):prop.getProperty("browser");
+		
+	//String browserName = prop.getProperty("browser");
 	
 	if(browserName.equals("chrome")) {
 		System.setProperty("webdriver.chrome.driver", ".//drivers//chromedriver.exe");

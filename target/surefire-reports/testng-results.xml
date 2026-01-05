@@ -1,29 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-12-27T04:45:09 GMT-12:00" name="Automation Framework" finished-at="2025-12-27T04:45:14 GMT-12:00" duration-ms="5373">
+  <suite started-at="2026-01-05T09:06:12 GMT-12:00" name="Automation Framework" finished-at="2026-01-05T09:06:34 GMT-12:00" duration-ms="21504">
     <groups>
     </groups>
-    <test started-at="2025-12-27T04:45:09 GMT-12:00" name="Automation" finished-at="2025-12-27T04:45:14 GMT-12:00" duration-ms="5373">
-      <class name="com.test.testcases.LoginPageTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.test.testcases.LoginPageTest@595b007d]" started-at="2025-12-27T04:45:09 GMT-12:00" name="setUp" finished-at="2025-12-27T04:45:13 GMT-12:00" duration-ms="4068" status="PASS">
+    <test started-at="2026-01-05T09:06:12 GMT-12:00" name="Automation" finished-at="2026-01-05T09:06:34 GMT-12:00" duration-ms="21504">
+      <class name="com.test.testcases.HomePageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.test.testcases.HomePageTest@595b007d]" started-at="2026-01-05T09:06:13 GMT-12:00" name="setUp" finished-at="2026-01-05T09:06:28 GMT-12:00" duration-ms="14649" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="forgotPasswordTest()[pri:0, instance:com.test.testcases.LoginPageTest@595b007d]" started-at="2025-12-27T04:45:14 GMT-12:00" name="forgotPasswordTest" finished-at="2025-12-27T04:45:14 GMT-12:00" duration-ms="103" status="PASS">
+        <test-method signature="homepageLogoTest()[pri:0, instance:com.test.testcases.HomePageTest@595b007d]" started-at="2026-01-05T09:06:28 GMT-12:00" name="homepageLogoTest" finished-at="2026-01-05T09:06:31 GMT-12:00" duration-ms="3198" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- forgotPasswordTest -->
-        <test-method signature="loginTest()[pri:0, instance:com.test.testcases.LoginPageTest@595b007d]" started-at="2025-12-27T04:45:14 GMT-12:00" name="loginTest" finished-at="2025-12-27T04:45:14 GMT-12:00" duration-ms="561" status="PASS">
+        </test-method> <!-- homepageLogoTest -->
+        <test-method signature="homepageTextVerifyTest()[pri:0, instance:com.test.testcases.HomePageTest@595b007d]" started-at="2026-01-05T09:06:31 GMT-12:00" name="homepageTextVerifyTest" finished-at="2026-01-05T09:06:34 GMT-12:00" duration-ms="3062" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- loginTest -->
-        <test-method signature="logoverification()[pri:0, instance:com.test.testcases.LoginPageTest@595b007d]" started-at="2025-12-27T04:45:14 GMT-12:00" name="logoverification" finished-at="2025-12-27T04:45:14 GMT-12:00" duration-ms="77" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- logoverification -->
-      </class> <!-- com.test.testcases.LoginPageTest -->
+        </test-method> <!-- homepageTextVerifyTest -->
+      </class> <!-- com.test.testcases.HomePageTest -->
     </test> <!-- Automation -->
   </suite> <!-- Automation Framework -->
 </testng-results>
