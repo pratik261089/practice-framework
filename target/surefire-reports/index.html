@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Automation_Framework" class="navigator-link">
-              <span class="suite-name border-passed">Automation Framework</span>
+              <span class="suite-name border-failed">Automation Framework</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Automation_Framework" class="navigator-link ">
-                    <span>D:\Practice\Framework\runner\smoke.xml</span>
+                    <span>D:\Practice\Framework\runner\regression.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -92,7 +92,21 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">2 methods,   2 passed</span>
+                    <span class="method-stats">3 methods, 1 failed,   2 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Automation_Framework" class="hide-methods failed suite-Automation_Framework"> (hide)</a> <!-- hide-methods failed suite-Automation_Framework -->
+                      <a href="#" panel-name="suite-Automation_Framework" class="show-methods failed suite-Automation_Framework"> (show)</a> <!-- show-methods failed suite-Automation_Framework -->
+                    </span>
+                    <div class="method-list-content failed suite-Automation_Framework">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Framework" title="com.test.testcases.LoginPageTest" class="method navigator-link" hash-for-method="logoverification">logoverification</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Automation_Framework -->
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,12 +117,12 @@
                     <div class="method-list-content passed suite-Automation_Framework">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Automation_Framework" title="com.test.testcases.HomePageTest" class="method navigator-link" hash-for-method="homepageLogoTest">homepageLogoTest</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Automation_Framework" title="com.test.testcases.LoginPageTest" class="method navigator-link" hash-for-method="forgotPasswordTest">forgotPasswordTest</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Automation_Framework" title="com.test.testcases.HomePageTest" class="method navigator-link" hash-for-method="homepageTextVerifyTest">homepageTextVerifyTest</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Automation_Framework" title="com.test.testcases.LoginPageTest" class="method navigator-link" hash-for-method="loginTest">loginTest</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Automation_Framework -->
@@ -123,24 +137,65 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Automation_Framework" class="panel Automation_Framework">
-          <div class="suite-Automation_Framework-class-passed">
+          <div class="suite-Automation_Framework-class-failed">
             <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">com.test.testcases.HomePageTest</span>
+              <img src="failed.png"/>
+              <span class="class-name">com.test.testcases.LoginPageTest</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="homepageLogoTest">
-                  </a> <!-- homepageLogoTest -->
-                  <span class="method-name">homepageLogoTest</span>
+                  <a name="logoverification">
+                  </a> <!-- logoverification -->
+                  <span class="method-name">logoverification</span>
+                  <div class="stack-trace">org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=143.0.7499.170)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.38.0&apos;, revision: &apos;6b412e825c*&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.17&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [bb5dd6298dbbacdff0d888489f7a8e57, isElementDisplayed {id=f.2ECDA664D3EF8008FA740EC8BB7C60B9.d.37A4B5CCBB1318F7FFC5F6FEF1BE16D0.e.15}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\hii\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57131}, goog:processID: 5204, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57131/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (bb5dd6298dbbacdff0d888489f7a8e57)] -&gt; xpath: //h1[text()=&apos;Log in&apos;]]
+Session ID: bb5dd6298dbbacdff0d888489f7a8e57
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.isDisplayed(RemoteWebElement.java:282)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy10.isDisplayed(Unknown Source)
+	at com.src.webpages.LoginPage.logoVerify(LoginPage.java:45)
+	at com.test.testcases.LoginPageTest.logoverification(LoginPageTest.java:36)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 40 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation_Framework-class-failed -->
+          <div class="suite-Automation_Framework-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.test.testcases.LoginPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="forgotPasswordTest">
+                  </a> <!-- forgotPasswordTest -->
+                  <span class="method-name">forgotPasswordTest</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="homepageTextVerifyTest">
-                  </a> <!-- homepageTextVerifyTest -->
-                  <span class="method-name">homepageTextVerifyTest</span>
+                  <a name="loginTest">
+                  </a> <!-- loginTest -->
+                  <span class="method-name">loginTest</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -148,7 +203,7 @@
         </div> <!-- panel Automation_Framework -->
         <div panel-name="test-xml-Automation_Framework" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">D:\Practice\Framework\runner\smoke.xml</span>
+            <span class="header-content">D:\Practice\Framework\runner\regression.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -160,7 +215,7 @@
   &lt;/listeners&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Automation&quot; verbose=&quot;0&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;com.test.testcases.HomePageTest&quot;/&gt;
+      &lt;class name=&quot;com.test.testcases.LoginPageTest&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Automation --&gt;
 &lt;/suite&gt; &lt;!-- Automation Framework --&gt;
@@ -200,20 +255,24 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(2);
+data.addRows(3);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'homepageLogoTest')
-data.setCell(0, 2, 'com.test.testcases.HomePageTest')
-data.setCell(0, 3, 3198);
+data.setCell(0, 1, 'loginTest')
+data.setCell(0, 2, 'com.test.testcases.LoginPageTest')
+data.setCell(0, 3, 1121);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'homepageTextVerifyTest')
-data.setCell(1, 2, 'com.test.testcases.HomePageTest')
-data.setCell(1, 3, 3062);
+data.setCell(1, 1, 'logoverification')
+data.setCell(1, 2, 'com.test.testcases.LoginPageTest')
+data.setCell(1, 3, 476);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'forgotPasswordTest')
+data.setCell(2, 2, 'com.test.testcases.LoginPageTest')
+data.setCell(2, 3, 257);
 window.suiteTableData['Automation_Framework']= { tableData: data, tableDiv: 'times-div-Automation_Framework'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 6 seconds</span>
+              <span class="suite-total-time">Total running time: 1 seconds</span>
               <div id="times-div-Automation_Framework">
               </div> <!-- times-div-Automation_Framework -->
             </div> <!-- times-div -->
@@ -239,18 +298,24 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">com.test.testcases.HomePageTest</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">com.test.testcases.LoginPageTest</div> <!-- chronological-class-name -->
               <div class="configuration-test before">
                 <span class="method-name">setUp</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-test before -->
               <div class="test-method">
-                <span class="method-name">homepageLogoTest</span>
-                <span class="method-start">14752 ms</span>
+                <span class="method-name">forgotPasswordTest</span>
+                <span class="method-start">10394 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <span class="method-name">homepageTextVerifyTest</span>
-                <span class="method-start">17957 ms</span>
+                <span class="method-name">loginTest</span>
+                <span class="method-start">10660 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">logoverification</span>
+                <span class="method-start">11786 ms</span>
               </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

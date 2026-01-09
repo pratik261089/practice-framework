@@ -9,11 +9,36 @@
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
 <tr><th colspan="8">Automation Framework</th></tr>
-<tr><td><a href="#t0">Automation</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">21,504</td><td></td><td></td></tr>
+<tr><td><a href="#t0">Automation</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">13,260</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Automation Framework</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Automation &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">com.test.testcases.HomePageTest</td><td><a href="#m0">homepageLogoTest</a></td><td rowspan="1">1767647188175</td><td rowspan="1">3198</td></tr><tr class="passedeven"><td><a href="#m1">homepageTextVerifyTest</a></td><td rowspan="1">1767647191380</td><td rowspan="1">3062</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Automation Framework</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Automation &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">com.test.testcases.LoginPageTest</td><td><a href="#m0">logoverification</a></td><td rowspan="1">1767758246700</td><td rowspan="1">476</td></tr><tr><th colspan="4">Automation &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">com.test.testcases.LoginPageTest</td><td><a href="#m1">forgotPasswordTest</a></td><td rowspan="1">1767758245308</td><td rowspan="1">257</td></tr><tr class="passedeven"><td><a href="#m2">loginTest</a></td><td rowspan="1">1767758245574</td><td rowspan="1">1121</td></tr></tbody>
 </table>
-<h2>Automation</h2><h3 id="m0">com.test.testcases.HomePageTest#homepageLogoTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">com.test.testcases.HomePageTest#homepageTextVerifyTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Automation</h2><h3 id="m0">com.test.testcases.LoginPageTest#logoverification</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=143.0.7499.170)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Build info: version: &apos;4.38.0&apos;, revision: &apos;6b412e825c*&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.17&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [bb5dd6298dbbacdff0d888489f7a8e57, isElementDisplayed {id=f.2ECDA664D3EF8008FA740EC8BB7C60B9.d.37A4B5CCBB1318F7FFC5F6FEF1BE16D0.e.15}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.170, chrome: {chromedriverVersion: 143.0.7499.169 (164b20aab62..., userDataDir: C:\Users\hii\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57131}, goog:processID: 5204, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57131/devtoo..., se:cdpVersion: 143.0.7499.170, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (bb5dd6298dbbacdff0d888489f7a8e57)] -&gt; xpath: //h1[text()=&apos;Log in&apos;]]
+Session ID: bb5dd6298dbbacdff0d888489f7a8e57
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.isDisplayed(RemoteWebElement.java:282)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy10.isDisplayed(Unknown Source)
+	at com.src.webpages.LoginPage.logoVerify(LoginPage.java:45)
+	at com.test.testcases.LoginPageTest.logoverification(LoginPageTest.java:36)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 40 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.test.testcases.LoginPageTest#forgotPasswordTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.test.testcases.LoginPageTest#loginTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>
